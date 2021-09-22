@@ -2,7 +2,9 @@ El tablero que se despliega en pantalla está compuesto por instancias de una cl
 
 **1. Lista Doblemente enlazada de instancias de la clase Casilla.**
 
-_Clase "DoubleNodeObj":_ Esta clase se encarga de crear los nodos donde se almacenarán los objetos de tipo casilla individualmente. Al ser un nodo doble, se puede acceder tanto al nodo siguiente como al anterior, lo cuál es de más utilidad que un nodo simple. Contiene métodos como:
-* _".getObj":_ retorna la instancia de la clase casilla guardada en dicho nodo.
-* _".getNext" / "getPrev":_ retorna la instancia de la clase casilla que está adelante o atrás de dicho nodo, respectivamente.
-* _".setNext" / ".setPrev":_ cambia el nodo siguiente o anterior por el nuevo nodo introducido, con su respectiva instancia de la clase casilla.
+_Clase "DoubleNodeObj":_ Esta clase se encarga de crear los nodos donde se almacenarán los objetos de tipo Casilla individualmente. Al ser un nodo doble, se puede acceder tanto al nodo siguiente como al anterior, lo cuál es de más utilidad que un nodo simple. Contiene métodos como:
+* _".getObj":_ retorna la instancia de la clase Casilla guardada en dicho nodo.
+* _".getNext" / "getPrev":_ retorna el nodo que está adelante o atrás de dicho nodo, respectivamente.
+* _".setNext" / ".setPrev":_ cambia el nodo siguiente o anterior por el nuevo nodo introducido, con su respectiva instancia de la clase Casilla.
+
+**2. 
