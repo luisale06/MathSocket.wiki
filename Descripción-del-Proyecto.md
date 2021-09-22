@@ -1,20 +1,31 @@
 MathSocket es un juego de mesa para dos jugadores simultáneos, en el cual cada jugador activa un dado virtual que genera un número entre uno y cuatro el cual le asigna la cantidad de casillas que avanza. El desplazamiento es en zigzag, tablero tiene una dimensión de 4 filas y 4 columnas, cuenta con cinco tipos de casillas diferentes las cuales son:
 
 1-Inicio.
+
 2-Reto.
+
 3-Trampa.
+
 4-Túnel.
+
 5-Fin.
+
 Cada una de las casillas tiene su función respectiva las cuales son las siguientes.
+
 Inicio:
 No tiene ninguna función o método, pero es la casilla que indica el comienzo del tablero.
+
 Reto:
 Hace que el jugador que caiga en ella, avance una casilla y además le da la posibilidad de plantearle un reto matemático al otro jugador, en caso de que este lo falle retrocede una casilla. Es la casilla más común del juego aparece al menos siete ves y los campos que van ocupar en el tablero se asignan aleatoriamente.
+
 Trampa:
 Esta casilla tiene como función que el jugador que caiga en ella retroceda en el tablero una cantidad de casillas que se asignan al azar entre uno y tres.
+
 Túnel:
 El método de esta casilla hace que el jugador que caiga en ella se le asigne una cantidad de casillas de forma aleatoria mínimo de 1 y máximo 3.
+
 Fin:
 Esta casilla cierra el juego asignado como ganador al jugador que caiga en ella.
+
 Cada jugador va tener un turno a la vez y las funciones de cada casilla solo se activan cuando el jugador cae en una de ellas por el dado, no cuando otra casilla los envía a una de ellas para así evitar que se caiga en un ciclo de movimientos entre casilla que por ser aleatorio la asignación de casillas podría darse el caso de que sea infinito por eso se contempla la restricción anterior.
 
