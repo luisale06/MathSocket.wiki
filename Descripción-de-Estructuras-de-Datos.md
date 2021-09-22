@@ -2,12 +2,12 @@ El tablero que se despliega en pantalla está compuesto por instancias de una cl
 
 **1. Lista Doblemente enlazada de instancias de la clase Casilla.**
 
-_Clase "DoubleNodeObj":_ Esta clase se encarga de crear los nodos donde se almacenarán los objetos de tipo Casilla individualmente. Al ser un nodo doble, se puede acceder tanto al nodo siguiente como al anterior, lo cuál es de más utilidad que un nodo simple. Contiene métodos como:
+Clase _"DoubleNodeObj":_ Esta clase se encarga de crear los nodos donde se almacenarán los objetos de tipo Casilla individualmente. Al ser un nodo doble, se puede acceder tanto al nodo siguiente como al anterior, lo cuál es de más utilidad que un nodo simple. Contiene métodos como:
 * _".getObj":_ retorna la instancia de la clase Casilla guardada en dicho nodo.
 * _".getNext" / ".getPrev":_ retorna el nodo que está adelante o atrás de dicho nodo, respectivamente.
 * _".setNext" / ".setPrev":_ cambia el nodo siguiente o anterior por el nuevo nodo introducido, con su respectiva instancia de la clase Casilla.
 
-_Clase "DoublyLinkedObj":_ Esta clase se encarga de enlazar las instancias de tipo Casilla con ayuda de los métodos de "DoubleNodeObj". Realiza una cadena de nodos, los cuales contiene las instancias de la clase deseadas de manera ordenada. Sus métodos principales son los siguientes:
+Clase _"DoublyLinkedObj":_ Esta clase se encarga de enlazar las instancias de tipo Casilla con ayuda de los métodos de "DoubleNodeObj". Realiza una cadena de nodos, los cuales contiene las instancias de la clase deseadas de manera ordenada. Sus métodos principales son los siguientes:
 * _".isEmpty":_ Verifica si la lista está vacía.
 * _".addObjAtEnd" / ".addObjAtFront":_ Agrega un nodo que contiene una instancia de Casilla, ya sea al final de la lista o al principio, respectivamente.
 * _".getNext" / ".getPrev":_ retorna el objeto dentro del nodo siguiente o anterior en la lista. Es un método directo sobre la lista, para extraer la instancia dentro de los nodos adyacentes, sin desordenarla o eliminar algún nodo.
