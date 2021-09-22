@@ -1,0 +1,1 @@
+![Diagrama de Clases](https://github.com/luisale06/MathSocket/blob/main/Diagrama.jpg)
