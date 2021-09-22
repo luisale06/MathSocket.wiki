@@ -1,6 +1,7 @@
 MathSocket es un juego de mesa para dos jugadores simultáneos, en el cual cada jugador activa un dado virtual que genera un número entre uno y cuatro el cual le asigna la cantidad de casillas que avanza. El desplazamiento es en zigzag, tablero tiene una dimensión de 4 filas y 4 columnas, cuenta con cinco tipos de casillas diferentes las cuales son:
 
 1-Inicio.
+
 2-Reto.
 
 3-Trampa.
