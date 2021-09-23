@@ -34,3 +34,20 @@ Esta casilla solo se encarga de ser la referencia de que inicia el tablero.
 
 * Subclase Casilla Fin:
 En el momento que un jugador llegue a esta casilla gana el juego.
+
+Clase MathSocket: Esta es la clase principal del juego la que se encarga de integrar todas las demás clases involucradas. En su instancia se crean los objetos necesarios para lógica de la ventana donde se desarrolla el juego.
+
+El método encargado de crear los objetos que se encargan de la interfaz se llama inter (“public void inter(String nombre1, String nombre2) {}”).
+Esta clase tienen un botón que es el que genera el Dado virtual, justamente después de esto se genera el recorrido del objeto que representa la ficha del jugador y al caer en la casilla se activa el método de esta a través de una método llamado “jugada” que recibe de parámetro la casilla donde cayo el jugador. 
+
+En la Función “Jugada” se emplean condicionales, como esta:
+“if (c.getTipo() == "Trampa") {“ 
+Que por medio de “Strings” y el método propio de las Casillas que retorna su tipo, ejecuta lo que corresponde en función de la casilla donde cayó el jugador, esto es para procurar hacer una separación de eventos, para que cuando se de que alguno pueda generar el triunfo de un jugador no desplegar el método acción de la “casilla” o en el caso de “Reto” que después de ejecutar su método  “acción”, se debe desplegar la interfaz del reto que esto es una tare de la clase “Math Socket” y no de la casilla propiamente.
+
+El método que se encarga de hacer que el jugador avance cuando se activa el dado es independiente y es único que activa las acciones de las casillas se llama avanzar, este recibe el numero aleatorio creado por el método “dado”, guardado en una variable global y a través de un ciclo se va correr un nodo las veces de dicho número. 
+
+   public void avanzar(int a, DoublyLinkedListObj l) {
+        while (a != 0) {
+            l.getNext();
+            a--;} }
+
