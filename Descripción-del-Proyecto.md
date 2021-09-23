@@ -9,7 +9,7 @@ MathSocket es un juego de mesa para dos jugadores simultáneos. En primera insta
 Cada una de las casillas tiene su función respectiva las cuales son las siguientes.
 
 1. Inicio: No tiene ninguna función o método, pero es la casilla que indica el comienzo del tablero.
-2. Reto: Hace que el jugador que caiga en ella, avance una casilla y además le da la posibilidad de plantearle un reto matemático al otro jugador, en caso de que este lo falle retrocede una casilla. Es la casilla más común del juego aparece al menos siete ves y los campos que van ocupar en el tablero se asignan aleatoriamente.
+2. Reto: Hace que el jugador que caiga en ella, avance una casilla y además le da la posibilidad de plantearle un reto matemático al otro jugador, en caso de que este lo falle retrocede una casilla. Es la casilla más común del juego aparece al menos siete veces y los campos que van ocupar en el tablero se asignan aleatoriamente.
 3. Trampa: Esta casilla tiene como función que el jugador que caiga en ella retroceda en el tablero una cantidad de casillas que se asignan al azar entre uno y tres.
 4. Túnel: El método de esta casilla hace que el jugador que caiga en ella se le asigne una cantidad de casillas de forma aleatoria mínimo de 1 y máximo 3.
 5. Fin: Esta casilla cierra el juego asignado como ganador al jugador que caiga en ella.
