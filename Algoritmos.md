@@ -40,7 +40,10 @@ Que por medio de “Strings” y el método propio de las Casillas que retorna s
 El método que se encarga de hacer que el jugador avance cuando se activa el dado es independiente y es único que activa las acciones de las casillas se llama avanzar, este recibe el numero aleatorio creado por el método “dado”, guardado en una variable global y a través de un ciclo se va correr un nodo las veces de dicho número. 
 
    public void avanzar(int a, DoublyLinkedListObj l) {
+
         while (a != 0) {
+
             l.getNext();
+
             a--;} }
 
