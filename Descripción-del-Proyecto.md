@@ -14,5 +14,5 @@ Cada una de las casillas tiene su función respectiva las cuales son las siguien
 4. Túnel: El método de esta casilla hace que el jugador que caiga en ella se le asigne una cantidad de casillas de forma aleatoria mínimo de 1 y máximo 3.
 5. Fin: Esta casilla cierra el juego asignado como ganador al jugador que caiga en ella.
 
-Cada jugador va tener un turno a la vez y las funciones de cada casilla solo se activan cuando el jugador cae en una de ellas por el dado, no cuando otra casilla los envía a una de ellas para así evitar que se caiga en un ciclo de movimientos entre casilla que por ser aleatorio la asignación de casillas podría darse el caso de que sea infinito por eso se contempla la restricción anterior.
+Cada jugador va tener un turno a la vez y las funciones de cada casilla solo se activan cuando el jugador cae en una de ellas por el dado, no cuando otra casilla los envía a una de ellas para así evitar que se caiga en un ciclo de movimientos entre casillas que, por ser aleatorio la asignación de casillas podría darse el caso de que sea infinito por eso se contempla la restricción anterior.
 
