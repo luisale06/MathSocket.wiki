@@ -22,6 +22,8 @@ En la segunda parte del desarrollo del juego se despliega la ventana del juego, 
 
 En la ventana de juego también se imprime un panel al costado derecho el cual va indicar instrucciones básicas del juego, como cuas es el color de cada casilla (azul para Reto, rojo para Trampa, verde para Túnel y magenta tanto para Inicio como para Final), además de cual ficha representa a cada jugador y el turno de cada cual.
 
-En la esquina inferior derecha estará el botón que activa el dado virtual, este es el mismo para cada jugador; lo que determina en función de cual se está ejecutando el dado es el turno en cuestión del jugador en juego.
+En la esquina inferior derecha estará el botón que activa el dado virtual, este es el mismo para cada jugador; lo que determina en función de cual se está ejecutando el dado es el turno en cuestión del jugador en juego.´
+
+En el demás espacio que no ocupa el dado, de la parte inferior de la ventana está toda la interfaz necesaria para ejecutar los retos, tanto para el que envía el reto como para el que lo responde. Este panel solo se va activar cuando se active la función de las casillas retos y cada parte puede ser usada por cualquiera de los jugadores lo que va determinar quien los usa es el turno del juego ya que un jugador puede enviar un reto solo durante su turno pero la interfaz si va contemplar indicar quien esta usando cada parte de ella según sea necesario.
 
 
