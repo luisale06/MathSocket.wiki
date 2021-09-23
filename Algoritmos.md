@@ -13,7 +13,6 @@ Por último está el método "void move() {…}". Este método se encarga de mov
 
 * Clase Lienzo:
 Esta es una herencia de “Canvas”, en ella se va dibujar el tablero y agregar los objetos avatares que serán las fichas de los jugadores. Recibe como parámetro la lista doblemente enlazada porque es la referencia para asignar los colores y se aprovecha la naturaleza de la misma para devolverse al campo de inicio antes de repintar el tablero.“public Lienzo(DoublyLinkedListObj l,DoublyLinkedListObj l2) {list = l }”.
-
 Se utiliza el método “Paint” propio de la clase “Canvas” y en él se define un ciclo, en el cual va tener condicionales para comparar el tipo de casilla de la lista en ese momento para asignar un color al cuadro del tablero, al final de cada iteración se corre un campo de la lista .
 Cuando termina todo el ciclo anterior se inicia otro solo para retroceder en la lista y dejarla en el orden original para el siguiente “repaint”.
 
