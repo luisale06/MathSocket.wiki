@@ -16,3 +16,12 @@ Cada una de las casillas tiene su función respectiva las cuales son las siguien
 
 Cada jugador va tener un turno a la vez y las funciones de cada casilla solo se activan cuando el jugador cae en una de ellas por el dado, no cuando otra casilla los envía a una de ellas para así evitar que se caiga en un ciclo de movimientos entre casillas que, por ser aleatorio la asignación de casillas podría darse el caso de que sea infinito por eso se contempla la restricción anterior.
 
+El programa se va ejecutar en dos partes, en la primera se van a desplegar dos ventanas diferentes en las cuales cada cual será en la que cada jugador ingrese su nombre, ambas están conectadas a través de sockets y hasta que ambos jugadores se conecten e ingresen sus nombres se va continuar el desarrollo del programa.
+
+En la segunda parte del desarrollo del juego se despliega la ventana del juego, esta contiene un panel donde se desarrolla el Tablero del juego, acá cada casilla va tener un color en función del tipo de casilla que se le haya asignado, el orden se asigna de forma aleatoria a excepción de las casillas Inicio y Fin las cuales ambas van estar al principio y final del tablero respectivamente. Para hacer la impresión, del orden y color de cada casilla del tablero se usa una lista doblemente enlazada ya que se puede retroceder en dicho tablero, aunque después de la impresión del tablero este no cambia se usa la misma lista que se usa para manejar el desplazamiento de cada jugador.
+
+En la ventana de juego también se imprime un panel al costado derecho el cual va indicar instrucciones básicas del juego, como cuas es el color de cada casilla (azul para Reto, rojo para Trampa, verde para Túnel y magenta tanto para Inicio como para Final), además de cual ficha representa a cada jugador y el turno de cada cual.
+
+En la esquina inferior derecha estará el botón que activa el dado virtual, este es el mismo para cada jugador; lo que determina en función de cual se está ejecutando el dado es el turno en cuestión del jugador en juego.
+
+
