@@ -22,7 +22,7 @@ Clase _"DoubleNodeSuper":_ Esta clase se encarga de crear los nodos donde se alm
 * _".getNext" / ".getPrev":_ retorna el nodo que está adelante o atrás, respectivamente.
 * _".setNext" / ".setPrev":_ cambia el nodo siguiente o anterior por el nuevo nodo introducido, con su respectiva instancia de la clase "DoublyLinkedListObj".
 
-Clase _"DoublyLinkedListSuper":_ Esta clase se encarga de enlazar las instancias de "DoublyLinkedListObj" con ayuda de los métodos de "DoubleNodeSuper". Realiza una cadena de dos nodos (aunque podría crear las que se necesiten) los cuales contiene listas doblemente enlazadas de manera ordenada. Sus métodos principales son los siguientes:
+Clase _"DoublyLinkedListSuper":_ Esta clase se encarga de enlazar las instancias de "DoublyLinkedListObj" con ayuda de los métodos de "DoubleNodeSuper". Realiza una cadena de nodos, los cuales contiene listas doblemente enlazadas de manera ordenada. Sus métodos principales son los siguientes:
 * _".isEmpty":_ verifica si la lista está vacía.
 * _".addListAtEnd":_ agrega un nodo que contiene una instancia de "DoublyLinkedListObj".
 * _".getNext":_ retorna la lista dentro del nodo siguiente en la lista. Es un método directo sobre la lista, para extraer la instancia dentro del nodo adyacente, sin desordenarla o eliminar algún nodo.
